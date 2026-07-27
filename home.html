@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Choose a Kurofy playlist by artist." />
+  <title>Kurofy — Home</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="brand"><img src="assets/images/logo.png" alt="Kurofy logo" /><span>Kurofy</span></a>
+    <ul class="nav-links"><li><a href="home.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li></ul>
+  </nav>
+  <main class="home">
+    <h1 class="home-title">What vibe are we feeling today?</h1>
+    <div class="artist-row">
+      <button class="artist-card" type="button" data-artist="kanye" aria-label="Open Kanye West's playlist"><img class="hat" src="assets/images/kuromi-hat.png" alt="" /><img class="artist-img" src="assets/images/kanye/cover.jpg" alt="Kanye West" /><span class="artist-name">Kanye West</span></button>
+      <button class="artist-card" type="button" data-artist="lana" aria-label="Open Lana Del Rey's playlist"><img class="hat" src="assets/images/kuromi-hat.png" alt="" /><img class="artist-img" src="assets/images/lana/cover.jpg" alt="Lana Del Rey" /><span class="artist-name">Lana Del Rey</span></button>
+      <button class="artist-card" type="button" data-artist="carti" aria-label="Open Playboi Carti's playlist"><img class="hat" src="assets/images/kuromi-hat.png" alt="" /><img class="artist-img" src="assets/images/carti/cover.jpg" alt="Playboi Carti" /><span class="artist-name">Playboi Carti</span></button>
+      <button class="artist-card" type="button" data-artist="bea" aria-label="Open Beabadoobee's playlist"><img class="hat" src="assets/images/kuromi-hat.png" alt="" /><img class="artist-img" src="assets/images/bea/cover.jpg" alt="Beabadoobee" /><span class="artist-name">Beabadoobee</span></button>
+      <button class="artist-card" type="button" data-artist="deftones" aria-label="Open Deftones' playlist"><img class="hat" src="assets/images/kuromi-hat.png" alt="" /><img class="artist-img" src="assets/images/deftones/cover.jpg" alt="Deftones" /><span class="artist-name">Deftones</span></button>
+    </div>
+  </main>
+  <script src="js/home.js"></script>
+</body>
+</html>

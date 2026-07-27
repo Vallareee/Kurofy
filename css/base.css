@@ -1,0 +1,16 @@
+:root { --bg-dark: #303234; --kuromi-pink: #ff77aa; --text-main: #fff; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { cursor: url("../assets/cursors/cursor.png") 12 12, auto; }
+body { min-height: 100vh; position: relative; z-index: 0; background: var(--bg-dark); color: var(--text-main); font-family: Arial, sans-serif; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(circle at center, rgba(0, 0, 0, 0.3), transparent 70%), url("../assets/images/overlay.png") center / cover repeat; opacity: 0.4; }
+a, button, .artist-card { cursor: url("../assets/cursors/cursor.png") 12 12, pointer; }
+.button { display: inline-block; padding: 12px 28px; border-radius: 999px; background: var(--kuromi-pink); color: #1e1720; font-size: 1rem; font-weight: 700; text-decoration: none; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.button:hover { transform: translateY(-2px); box-shadow: 0 0 22px rgba(255, 119, 170, 0.7); }
+.navbar { position: relative; z-index: 10; display: flex; align-items: center; justify-content: space-between; height: 65px; padding: 0 30px; background: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.7)); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5); backdrop-filter: blur(6px); }
+.brand { display: flex; align-items: center; gap: 10px; color: #fff; font-size: 1.3rem; font-weight: 700; font-style: italic; text-decoration: none; transition: transform 0.2s ease; }
+.brand img { width: 45px; }
+.nav-links { display: flex; gap: 20px; list-style: none; }
+.nav-links a { display: inline-block; color: #fff; font-size: 1rem; font-style: italic; text-decoration: none; transition: transform 0.2s ease, color 0.2s ease; }
+.brand:hover, .nav-links a:hover { transform: scale(1.08); color: var(--kuromi-pink); }
+.nav-links a[aria-current="page"] { color: var(--kuromi-pink); }
+@media (max-width: 520px) { .navbar { padding: 0 18px; } .brand { font-size: 1.1rem; } .brand img { width: 38px; } .nav-links { gap: 14px; } }

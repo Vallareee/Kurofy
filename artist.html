@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Play a curated Kurofy artist playlist." />
+  <title>Kurofy - Artist</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/artist.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="home.html" class="brand"><img src="assets/images/logo.png" alt="Kurofy logo" /><span>Kurofy</span></a>
+    <ul class="nav-links"><li><a href="home.html">Home</a></li><li><a href="about.html">About</a></li></ul>
+  </nav>
+  <main class="artist-layout">
+    <section class="artist-card">
+      <img id="artistImage" alt="Artist or album cover" />
+      <div class="artist-text" id="artistText"><p class="this-is">This is</p><h1 id="artistName"></h1></div>
+    </section>
+    <section class="song-card" aria-label="Playlist"><div id="songList"></div></section>
+  </main>
+  <footer class="player hidden" id="player">
+    <div class="controls" aria-label="Playback controls">
+      <button id="shuffle" type="button" title="Shuffle" aria-label="Shuffle">&#8646;</button>
+      <button id="prev" type="button" title="Previous track" aria-label="Previous track">&#9198;</button>
+      <button id="playPause" type="button" title="Play or pause" aria-label="Play or pause"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><polygon points="10,8 16,12 10,16"></polygon></svg></button>
+      <button id="next" type="button" title="Next track" aria-label="Next track">&#9197;</button>
+      <button id="loop" type="button" title="Repeat" aria-label="Repeat">&#10227;</button>
+    </div>
+    <div class="progress"><span id="currentTime">0:00</span><div class="progress-track"><input type="range" id="progressBar" value="0" min="0" max="100" aria-label="Song progress" /><img src="assets/gifs/progress.gif" class="progress-gif" alt="" /></div><span id="totalTime">0:00</span></div>
+  </footer>
+  <script src="js/artists-data.js"></script>
+  <script src="js/artist-player.js"></script>
+</body>
+</html>

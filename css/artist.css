@@ -1,0 +1,22 @@
+.artist-layout { display: flex; align-items: flex-start; justify-content: center; gap: 70px; padding: 20px 24px 150px; }
+.not-found { display: grid; min-height: 100vh; place-content: center; gap: 16px; text-align: center; }.not-found a { color: var(--kuromi-pink); }
+.artist-card { position: relative; flex: 0 1 500px; width: min(500px, 100%); aspect-ratio: 1; overflow: hidden; border-radius: 28px; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), 0 0 80px rgba(0, 0, 0, 0.4); }
+.artist-card::after { content: ""; position: absolute; right: 0; bottom: 0; left: 0; height: 45%; pointer-events: none; background: linear-gradient(to top, rgba(0, 0, 0, 0.78), transparent); }
+.artist-card img { display: block; width: 100%; height: 100%; border-radius: inherit; object-fit: cover; transition: opacity 0.25s ease, transform 0.25s ease; }
+.artist-card img.fade-out { opacity: 0; transform: scale(0.98); }
+.artist-text { position: absolute; z-index: 1; bottom: 40px; left: 40px; text-shadow: 0 6px 20px rgba(0, 0, 0, 0.85); }
+.this-is { font-size: 1.2rem; font-style: italic; opacity: 0.85; }
+.artist-text h1 { margin-top: 6px; font-size: 2.6rem; font-style: italic; }
+.song-card { width: min(360px, 100%); padding-top: 20px; }
+.song-item { display: flex; align-items: center; justify-content: space-between; min-height: 54px; width: 100%; margin-bottom: 16px; padding: 14px 22px; border: 0; border-radius: 30px; background: linear-gradient(to right, rgba(100, 90, 119, 0.85), rgba(60, 60, 60, 0.75)); color: #fff; font: inherit; text-align: left; transition: transform 0.25s ease, box-shadow 0.2s ease, background 0.25s ease; }
+.song-item:hover, .song-item:focus-visible { outline: none; background: rgba(60, 56, 62, 0.95); box-shadow: 0 0 18px var(--kuromi-pink); transform: translateX(6px); }
+.song-title { font-size: 1.05rem; }.song-duration { opacity: 0.8; }
+.song-item.active { background: linear-gradient(to right, rgba(65, 30, 105, 0.97), rgba(45, 20, 85, 0.97)); box-shadow: 0 0 18px rgba(255, 119, 170, 0.5); }
+.song-item.active .song-title { font-weight: 700; }
+.player { position: fixed; z-index: 20; bottom: 0; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px 0 20px; border-top: 1px solid rgba(255, 255, 255, 0.05); background: linear-gradient(to top, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.8)); box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.5); backdrop-filter: blur(6px); }.hidden { display: none; }
+.controls { display: flex; align-items: center; justify-content: center; gap: 34px; }.controls button { display: grid; place-items: center; padding: 6px; border: 0; background: transparent; color: #fff; font-size: 28px; line-height: 1; transition: transform 0.2s ease, color 0.2s ease; }.controls svg { width: 30px; height: 30px; }.controls button:hover { color: var(--kuromi-pink); transform: scale(1.15); }.controls button.active { color: var(--kuromi-pink); filter: drop-shadow(0 0 6px var(--kuromi-pink)); }#playPause svg { width: 36px; height: 36px; }#loop { position: relative; }#loop.repeat-one::after { content: "1"; position: absolute; right: 0; bottom: 0; color: var(--kuromi-pink); font-size: 10px; font-weight: 700; }
+.progress { display: flex; align-items: center; gap: 12px; width: min(80%, 900px); }.progress-track { position: relative; flex: 1; }.progress-gif { position: absolute; top: -20px; width: 65px; pointer-events: none; transform: translateX(-50%); }.progress-track, #progressBar { cursor: pointer; }
+#progressBar { width: 100%; height: 4px; appearance: none; border-radius: 10px; outline: none; background: #fff; }#progressBar::-webkit-slider-thumb { width: 14px; height: 14px; appearance: none; border-radius: 50%; background: var(--kuromi-pink); }#progressBar::-moz-range-thumb { width: 14px; height: 14px; border: 0; border-radius: 50%; background: var(--kuromi-pink); }
+#currentTime, #totalTime { width: 40px; font-size: 0.85rem; opacity: 0.8; text-align: center; }
+@media (max-width: 900px) { .artist-layout { flex-direction: column; align-items: center; gap: 16px; }.artist-card { flex-basis: auto; }.song-card { padding-top: 0; } }
+@media (max-width: 520px) { .artist-layout { padding: 16px 16px 145px; }.artist-text { bottom: 26px; left: 26px; }.artist-text h1 { font-size: 2rem; }.controls { gap: 18px; }.progress { width: calc(100% - 24px); gap: 6px; } }

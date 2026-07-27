@@ -40,7 +40,7 @@ A Spotify-inspired front-end music player with a Kuromi-themed interface, create
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Vallareee/Kurofy
    ```
 
 2. Open the project folder.
